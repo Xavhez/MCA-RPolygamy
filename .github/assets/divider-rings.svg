@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 40" width="800" height="40" role="img" aria-label="Decorative interlocking rings divider">
+  <defs>
+    <linearGradient id="leftLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#DDA43A" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#DDA43A" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="rightLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E88D9F" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#E88D9F" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <line x1="20" y1="20" x2="352" y2="20" stroke="url(#leftLine)" stroke-width="2" stroke-linecap="round"/>
+  <line x1="448" y1="20" x2="780" y2="20" stroke="url(#rightLine)" stroke-width="2" stroke-linecap="round"/>
+  <!-- Gold ring (back) -->
+  <circle cx="386" cy="20" r="11" fill="none" stroke="#DDA43A" stroke-width="3.5"/>
+  <!-- Rose gold ring (front) -->
+  <circle cx="414" cy="20" r="11" fill="none" stroke="#E88D9F" stroke-width="3.5"/>
+  <!-- Over/under weave arc so rings look genuinely interlocked -->
+  <path d="M 397 20 A 11 11 0 0 1 393.5 12" fill="none" stroke="#DDA43A" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- Tiny ruby heart dot accent -->
+  <circle cx="400" cy="20" r="2.2" fill="#C72F3E"/>
+</svg>

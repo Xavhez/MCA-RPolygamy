@@ -1,0 +1,32 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.xavie.mcapolygamy.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "mcapolygamy.refmap.json",
+  "mixins": [
+    "BreedableRelationshipMixin",
+    "EngagementRingItemMixin",
+    "FamilyTreeNodeMixin",
+    "GetInteractDataRequestMixin",
+    "MatchmakersRingItemMixin",
+    "PlayerSaveDataMixin",
+    "RelationshipItemMixin",
+    "RelationshipMixin",
+    "VillageMarriageManagerMixin",
+    "VillagerCommandHandlerMixin",
+    "VillagerEditorSyncRequestMixin",
+    "WeddingRingItemMixin"
+  ],
+  "client": [
+    "AbstractDynamicScreenMixin",
+    "CreateWorldScreenMixin",
+    "FamilyTreeScreenAccessor",
+    "InteractScreenAccessor",
+    "InteractScreenMixin",
+    "MinecraftScreenMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

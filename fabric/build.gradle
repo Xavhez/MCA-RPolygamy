@@ -1,0 +1,99 @@
+plugins {
+    id 'fabric-loom' version '1.19.6'
+    id 'java'
+}
+
+version = mod_version
+group = mod_group_id
+
+base {
+    archivesName = 'MCA-RPolygamy-fabric'
+}
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_17
+    targetCompatibility = JavaVersion.VERSION_17
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.release = 17
+}
+
+loom {
+    mixin {
+        useLegacyMixinAp = true
+        defaultRefmapName = "${mod_id}.refmap.json"
+    }
+}
+
+repositories {
+    flatDir {
+        dirs 'libs'
+    }
+    maven {
+        name = 'Modrinth'
+        url = 'https://api.modrinth.com/maven'
+    }
+}
+
+dependencies {
+    minecraft "com.mojang:minecraft:${minecraft_version}"
+    mappings loom.officialMojangMappings()
+    modImplementation "net.fabricmc:fabric-loader:${loader_version}"
+    modImplementation "net.fabricmc.fabric-api:fabric-api:${fabric_version}"
+
+    // Place MCA Reborn 1.20.1 universal JAR inside libs/ or resolve via Modrinth Maven
+    // Example: modImplementation "maven.modrinth:minecraft-comes-alive-reborn:<version>"
+    def localMcaJars = fileTree(dir: 'libs', include: '*.jar')
+    if (localMcaJars.isEmpty()) {
+        logger.warn('No MCA Reborn JAR found in fabric/libs/. Place a 1.20.1 MCA universal JAR inside fabric/libs/.')
+    }
+    modImplementation localMcaJars
+}
+
+processResources {
+    filteringCharset = 'UTF-8'
+    var replaceProperties = [
+            minecraft_version: minecraft_version,
+            mod_id           : mod_id,
+            mod_name         : mod_name,
+            mod_version      : mod_version,
+            mod_license      : mod_license,
+            mod_authors      : mod_authors,
+            mod_description  : mod_description
+    ]
+    inputs.properties replaceProperties
+
+    filesMatching('fabric.mod.json') {
+        expand replaceProperties
+    }
+}
+
+tasks.named('jar', Jar).configure {
+    from('LICENSE') {
+        rename { "${it}_${mod_id}" }
+    }
+    manifest {
+        attributes([
+                'Specification-Title'   : mod_name,
+                'Specification-Vendor'  : mod_authors,
+                'Specification-Version' : '1',
+                'Implementation-Title'  : mod_name,
+                'Implementation-Version': mod_version,
+                'Implementation-Vendor' : mod_authors
+        ])
+    }
+}
+
+tasks.register('sourceZip', Zip) {
+    archiveFileName = "MCA-RPolygamy-fabric-${mod_version}-source.zip"
+    destinationDirectory = layout.buildDirectory.dir('libs')
+    from(layout.projectDirectory) {
+        include 'build.gradle', 'settings.gradle', 'gradle.properties', 'LICENSE', 'README.md',
+                'gradlew', 'gradlew.bat', 'gradle/wrapper/**'
+    }
+    from(layout.projectDirectory.dir('src')) {
+        into 'src'
+    }
+}

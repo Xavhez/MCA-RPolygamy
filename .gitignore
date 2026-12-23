@@ -1,0 +1,31 @@
+# Gradle & Loaders
+.gradle/
+**/build/
+**/builds/
+**/run/
+**/logs/
+logs/
+*.log
+
+# Dependencies (MCA Reborn JARs are external)
+**/libs/
+
+# IDE
+.idea/
+**/.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.classpath
+.project
+.settings/
+bin/
+out/
+
+# OS & Temp
+.DS_Store
+Thumbs.db
+*.zip
+*.jar
+!fabric/gradle/wrapper/gradle-wrapper.jar

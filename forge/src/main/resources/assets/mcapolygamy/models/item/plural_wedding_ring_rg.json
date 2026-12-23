@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "mcapolygamy:item/plural_wedding_ring_rg"
+  }
+}

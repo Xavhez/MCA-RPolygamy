@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ADA",
+    "EWE",
+    "GGG"
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:amethyst_shard"
+    },
+    "D": {
+      "item": "minecraft:diamond"
+    },
+    "E": {
+      "item": "minecraft:emerald"
+    },
+    "W": {
+      "item": "mca:wedding_ring_rg"
+    },
+    "G": {
+      "item": "mca:rose_gold_ingot"
+    }
+  },
+  "result": {
+    "item": "mcapolygamy:plural_wedding_ring_rg"
+  }
+}

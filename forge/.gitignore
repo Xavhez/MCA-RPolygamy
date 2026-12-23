@@ -1,0 +1,27 @@
+# Gradle & Forge
+.gradle/
+build/
+run/
+logs/
+*.log
+
+# Dependencies (MCA Reborn JARs are external)
+libs/
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.classpath
+.project
+.settings/
+bin/
+out/
+
+# OS & Temp
+.DS_Store
+Thumbs.db
+*.zip
+*.jar
