@@ -1,0 +1,23 @@
+name: Suggestion / Sugerencia o traducción
+description: Suggest a feature, balance tweak, or contribute a translation.
+title: "[Suggestion]: "
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category / Categoría
+      options:
+        - New Feature / Nueva mecánica
+        - Balance / Ajuste de balance
+        - UI / Interfaz
+        - Translation / Traducción
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details / Detalles
+      description: Explain your idea or the language you would like to help translate.
+    validations:
+      required: true

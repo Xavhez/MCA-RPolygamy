@@ -1,0 +1,65 @@
+name: Bug Report / Reportar un error
+description: Report a bug, crash, or compatibility issue in MCA-RPolygamy (Forge or Fabric).
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a bug! / ¡Gracias por reportar el error!
+        Please fill in the environment details below so we can reproduce it quickly.
+  - type: dropdown
+    id: loader
+    attributes:
+      label: Mod Loader
+      options:
+        - Forge 1.20.1
+        - Fabric 1.20.1
+    validations:
+      required: true
+  - type: dropdown
+    id: environment
+    attributes:
+      label: Environment / Entorno
+      options:
+        - Singleplayer / Un jugador
+        - Dedicated Server / Servidor dedicado
+        - LAN
+    validations:
+      required: true
+  - type: input
+    id: mod_version
+    attributes:
+      label: MCA-RPolygamy Version
+      placeholder: e.g. 1.0.0 (Forge) or 1.0.0-beta.1 (Fabric)
+    validations:
+      required: true
+  - type: input
+    id: mca_version
+    attributes:
+      label: MCA Reborn Version
+      placeholder: e.g. 7.7.5+1.20.1
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened? / ¿Qué ocurrió?
+      description: Clear description of the bug and what you expected to happen.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce / Pasos para reproducirlo
+      placeholder: |
+        1. Create a world with Balanced Love
+        2. ...
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Crash Report / latest.log (optional)
+      description: Paste relevant log lines or link a mclo.gs / pastebin URL.
+      render: text
