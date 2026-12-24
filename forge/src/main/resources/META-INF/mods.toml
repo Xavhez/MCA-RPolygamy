@@ -11,7 +11,7 @@ logoBlur=false
 displayURL="https://github.com/Xavhez/MCA-RPolygamy"
 issueTrackerURL="https://github.com/Xavhez/MCA-RPolygamy/issues"
 authors="${mod_authors}"
-credits="Inspired by Eldline's MCA:R POLYGAMY. Special thanks to Luke100000 and the MCA Reborn team."
+credits="Inspired by Eldline's MCA:R POLYGAMY. Special thanks to Luke100000 and the MCA Reborn team. Brazilian Portuguese (pt_br) translation by MineiroModder."
 description='''${mod_description}'''
 
 [[dependencies.${mod_id}]]

@@ -13,7 +13,7 @@
   <a href="https://www.curseforge.com/minecraft/mc-mods/mca-rpolygamy"><img src="https://img.shields.io/badge/Minecraft-1.20.1-62B47A?style=for-the-badge&logo=minecraft&logoColor=white" alt="Minecraft 1.20.1" /></a>
   <a href="forge/"><img src="https://img.shields.io/badge/Forge-1.0.0-2E4255?style=for-the-badge" alt="Forge 1.0.0" /></a>
   <a href="fabric/"><img src="https://img.shields.io/badge/Fabric-1.0.0--beta.1-DBD0B4?style=for-the-badge" alt="Fabric 1.0.0-beta.1" /></a>
-  <a href="#english"><img src="https://img.shields.io/badge/Languages-EN%20%C2%B7%20ES-DDA43A?style=for-the-badge" alt="Languages EN and ES" /></a>
+  <a href="#english"><img src="https://img.shields.io/badge/Languages-EN%20%C2%B7%20ES%20%C2%B7%20PT--BR-DDA43A?style=for-the-badge" alt="Languages EN, ES, and PT-BR" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-GPL--3.0-C72F3E?style=for-the-badge" alt="License GPL-3.0" /></a>
 </p>
 
@@ -185,6 +185,7 @@ An independent add-on for **Minecraft Comes Alive (MCA Reborn)** on **Minecraft 
 
 - **Eldline**, creator of **MCA:R POLYGAMY**, which inspired this project.
 - **Luke100000** and the **MCA Reborn** team for creating and maintaining the base mod.
+- **MineiroModder**, for contributing the Brazilian Portuguese (`pt_br`) translation.
 
 <p align="center"><img src=".github/assets/divider-rings.svg" width="640" alt="" /></p>
 
@@ -270,6 +271,7 @@ Addon independiente para **Minecraft Comes Alive (MCA Reborn)** en **Minecraft 1
 
 - A **Eldline**, por su mod **MCA:R POLYGAMY**, que sirvió como inspiración para crear este proyecto.
 - A **Luke100000** y al equipo de **MCA Reborn** por desarrollar y mantener el mod base.
+- A **MineiroModder**, por colaborar con la traducción al portugués de Brasil (`pt_br`).
 
 <p align="center"><img src=".github/assets/divider-hearts.svg" width="520" alt="" /></p>
 
